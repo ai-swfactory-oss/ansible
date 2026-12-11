@@ -1,12 +1,12 @@
 {
   "package": "ansible",
-  "version": "2.21.5",
+  "version": "2.22.1",
   "repack": 0,
   "license": "GPL-3.0-or-later",
   "license_dist": "ansible_core",
   "requirements": [
-    "ansible-core==2.21.5",
-    "ansible-lint==26.10.1",
+    "ansible-core==2.22.1",
+    "ansible-lint==26.11.1",
     "cryptography==48.0.1"
   ],
   "gpl_sources": [
@@ -29,46 +29,46 @@
   },
   "python": {
     "version": "3.13.18",
-    "build": "20261026",
+    "build": "20261211",
     "assets": {
       "darwin-arm64": {
         "install": {
-          "name": "cpython-3.13.18+20261026-aarch64-apple-darwin-install_only_stripped.tar.gz",
-          "digest": "sha256:8392b6ea51d94391befb2c31ebe75463f045d0b69dfcf5e1bb3234e1f5fa3405"
+          "name": "cpython-3.13.18+20261211-aarch64-apple-darwin-install_only_stripped.tar.gz",
+          "digest": "sha256:20f92cc152f5aa46ea47acace237833feb7c1b2a538e7845cca186aa69f99041"
         },
         "full": {
-          "name": "cpython-3.13.18+20261026-aarch64-apple-darwin-pgo+lto-full.tar.zst",
-          "digest": "sha256:5706f1fdf82f7ea10b56a9b9cbadfa5f372010568a9794f19e0af4c48d975f34"
+          "name": "cpython-3.13.18+20261211-aarch64-apple-darwin-pgo+lto-full.tar.zst",
+          "digest": "sha256:7fd2e4d0fee46ba2d4d4d26aae9259fb3934a6da412c6e8bb4978eec3fea486b"
         }
       },
       "darwin-x64": {
         "install": {
-          "name": "cpython-3.13.18+20261026-x86_64-apple-darwin-install_only_stripped.tar.gz",
-          "digest": "sha256:7412c19d896c99431b74a18a5643e110449a7f9590fbab179c3e5ab27b9aa9e3"
+          "name": "cpython-3.13.18+20261211-x86_64-apple-darwin-install_only_stripped.tar.gz",
+          "digest": "sha256:55b6910ea46be6277d7076bae8a837f941907af146cba5327076a6d3e22d63ae"
         },
         "full": {
-          "name": "cpython-3.13.18+20261026-x86_64-apple-darwin-pgo+lto-full.tar.zst",
-          "digest": "sha256:3b07eb16ae3d4f15e71ba5173f5ebf98156a4fbb1fc62a531b680efadff28feb"
+          "name": "cpython-3.13.18+20261211-x86_64-apple-darwin-pgo+lto-full.tar.zst",
+          "digest": "sha256:0ac89dc5f62234ffb2108a2447056c1dd57814750f902b10451d37d729f5a0da"
         }
       },
       "linux-arm64": {
         "install": {
-          "name": "cpython-3.13.18+20261026-aarch64-unknown-linux-gnu-install_only_stripped.tar.gz",
-          "digest": "sha256:578d9da1983463ffb0c8c98ab0da2f18177f44069328eb0af847860c1eb05c3e"
+          "name": "cpython-3.13.18+20261211-aarch64-unknown-linux-gnu-install_only_stripped.tar.gz",
+          "digest": "sha256:6e0b9d535850b27141d953ebeec44a92e6bef5fe4e72987b14527e4942b1e6f9"
         },
         "full": {
-          "name": "cpython-3.13.18+20261026-aarch64-unknown-linux-gnu-pgo+lto-full.tar.zst",
-          "digest": "sha256:069e9ae72f35f8ac743e1dad224417b07a3728971bc8333fe08b78e4c24bee12"
+          "name": "cpython-3.13.18+20261211-aarch64-unknown-linux-gnu-pgo+lto-full.tar.zst",
+          "digest": "sha256:379741f8f934c5a2f9fb5c10797dad753d0fc6e3257411d62033a312a82691ae"
         }
       },
       "linux-x64": {
         "install": {
-          "name": "cpython-3.13.18+20261026-x86_64-unknown-linux-gnu-install_only_stripped.tar.gz",
-          "digest": "sha256:df15fe60d3ff55bf9dcf25824b5572756bb8816ff93865a273d3301d7066a8b7"
+          "name": "cpython-3.13.18+20261211-x86_64-unknown-linux-gnu-install_only_stripped.tar.gz",
+          "digest": "sha256:611aa9224aa2888f72cb561e68938a16fd6fdfef92a2bbdaee439adf54b61dca"
         },
         "full": {
-          "name": "cpython-3.13.18+20261026-x86_64-unknown-linux-gnu-pgo+lto-full.tar.zst",
-          "digest": "sha256:f003449a05408c2e4b184f2a7abd1ea277081ff1a9100289075243ab5ed81207"
+          "name": "cpython-3.13.18+20261211-x86_64-unknown-linux-gnu-pgo+lto-full.tar.zst",
+          "digest": "sha256:a87700b610229d34973e5ca5bb468d8b5efc3aa60073988b24d2b8105d54b276"
         }
       }
     }
